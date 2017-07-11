@@ -1,4 +1,4 @@
-Cognos Express Cookbook — About this text
+[实时热负荷个](https://github.com/linbaicome/IBMCognosblogs/wiki/%E5%AD%90%E9%A1%B5%E9%9D%A21)
 About this text
 ![测试](https://ask.hellobi.com/uploads/article/20170109/e6b47788a47edab174fab521c7d7ff4d.gif)
 This cookbook was originally made for Dr. Eitel J.M. Lauria’s class. The aim is to teach students how to use IBM’s Cognos Express (v10.1.0) in an intuitive way with almost 300 images. Each recipe contains a:
