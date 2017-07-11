@@ -1,6 +1,6 @@
 Cognos Express Cookbook — About this text
 About this text
-
+![测试](https://ask.hellobi.com/uploads/article/20170109/e6b47788a47edab174fab521c7d7ff4d.gif)
 This cookbook was originally made for Dr. Eitel J.M. Lauria’s class. The aim is to teach students how to use IBM’s Cognos Express (v10.1.0) in an intuitive way with almost 300 images. Each recipe contains a:
 
 Problem: what needs to be done.
